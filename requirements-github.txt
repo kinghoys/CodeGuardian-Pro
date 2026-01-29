@@ -1,0 +1,5 @@
+# GitHub Integration Requirements
+
+PyGithub==2.1.1
+PyJWT==2.8.0
+cryptography==41.0.7
